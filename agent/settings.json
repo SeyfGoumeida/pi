@@ -1,0 +1,13 @@
+{
+  "lastChangelogVersion": "0.84.3",
+  "theme": "dark",
+  "defaultProvider": "amazon-bedrock",
+  "defaultModel": "minimax.minimax-m2.5",
+  "defaultThinkingLevel": "high",
+  "packages": [
+    "npm:@upstash/context7-pi",
+    "npm:@ff-labs/pi-fff",
+    "npm:@juicesharp/rpiv-ask-user-question",
+    "npm:@juicesharp/rpiv-todo"
+  ]
+}
